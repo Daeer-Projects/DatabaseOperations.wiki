@@ -41,7 +41,7 @@ The constructor can extract out the options required for use in the backup proce
 
 This is the path to where the user wants to save the ".bak" file (or database backup file).
 
-If this is left as an empty string (need to make that the default -> add new issue to do this), the operator will save the backup at the default save location for the database/server.
+If this is left as an empty string (need to make that the default -> issue raised), the operator will save the backup at the default save location for the database/server.
 
 #### Execution Timeout (seconds)
 
