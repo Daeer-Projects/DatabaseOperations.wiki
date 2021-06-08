@@ -2,4 +2,51 @@
 
 ## Backup Operator
 
-...
+To create a new instance of the `BackupOperator` you would use the following syntax:
+
+```csharp
+var backupOperator = new BackupOperator();
+```
+
+When you want to backup a database, the library needs some options supplied.
+
+1. A connection string.
+2. A path when the backup is going to be stored.
+3. An optional timeout - this is the SQL execution timeout, not the timeout when connecting to the database.
+
+Here is an example:
+
+```csharp
+const string connectionString = @"server=MyComputer\SQLDEV;database=TestDatabase;Integrated Security=SSPI;Connect Timeout=5;";
+const string backupPath = @"E:\Database\Backups\";
+
+var result = backupOperator.BackupDatabase(new ConnectionOptions(connectionString, backupPath));
+```
+
+### Connection Options
+
+The `ConnectionOptions` class is constructed using the three options mentioned above.
+
+#### The Connection String
+
+A connection string can be made up using several elements, some of which have multiple names.
+
+The constructor can extract out the options required for use in the backup process.
+
+#### Backup Path
+
+This is the path to where the user wants to save the ".bak" file (or database backup file).
+
+If this is left as an empty string (need to make that the default -> add new issue to do this), the operator will save the backup at the default save location for the database/server.
+
+#### Execution Timeout (seconds)
+
+**NOTE**
+
+Not to be confused with the connection timeout.
+
+**END NOTE**
+
+This is how long you want the script to be executing for.  If the database being backed up is quite large, then this needs to be a large value.
+
+The library has a default of one hour.  When using the library, you find that this is not enough, set a larger timeout.
