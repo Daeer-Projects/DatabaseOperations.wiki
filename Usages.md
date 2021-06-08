@@ -23,6 +23,10 @@ const string backupPath = @"E:\Database\Backups\";
 var result = backupOperator.BackupDatabase(new ConnectionOptions(connectionString, backupPath));
 ```
 
+A connection timeout can be set in the connection string.  The library sets it to five seconds.  This is so the user knows the connection failed early, rather than waiting for a long time, or indefinitely.
+
+If you have any issues with using a slow database, then raise an issue on this library, and the maintainer will see about increasing this, or make it another option.
+
 ### Connection Options
 
 The `ConnectionOptions` class is constructed using the three options mentioned above.
