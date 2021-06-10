@@ -1,4 +1,4 @@
-# Welcome to the Database Operations wiki!
+# Welcome to the Database Operations Wiki!
 
 This library is being provided to use deployment/utilities to automate some of the operations that can be performed on a MS SQL Server Database.
 
