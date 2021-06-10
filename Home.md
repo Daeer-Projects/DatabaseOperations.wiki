@@ -1,11 +1,14 @@
 # Welcome to the Database Operations Wiki!
 
-This library is being provided to use deployment/utilities to automate some of the operations that can be performed on a MS SQL Server Database.
+The purpose of this library is to provide the consumer with tools to perform database operations.  The library has been designed for use in deployment/utilities to automate the tasks usually done manually.
+
+**NOTE**
+Microsoft SQL Server Databases only.
 
 ## Introduction
 
-When I have had to back up and restore databases, I used the tools in MS SQL Server Management Studio or Azure Data Studio.  For most of the work I do, this is perfectly fine.
+I have used tools in Microsoft SQL Server Management Studio or Azure Data Studio to back up databases.  The programs provided me with the tools needed to conduct the tasks required.
 
-The problem came when I had to create a tool used in C# to do this process for me.  Now the process is quite easy using a small SQL script.  However, when I went looking for a library on NuGet for me to use, there were none.
+The problem came when I had to create a tool used in C# to do the same process for me. Now the process is easy using a small SQL script. However, when I went looking for a library on NuGet for me to use, there were none.
 
-So I had to write my own.
+So, I made this library that I am now putting out there for other people to use.
