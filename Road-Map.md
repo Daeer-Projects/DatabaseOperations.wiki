@@ -16,5 +16,7 @@ Initial release.
 
 Adding the restore database feature.
 
+### Features
+
 * `BackupOperator` -> to backup a database on a local or remote server.
 * `RestoreOperator` -> to restore a database from a backup.
