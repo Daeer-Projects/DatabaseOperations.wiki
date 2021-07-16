@@ -2,14 +2,16 @@
 
 ## Backup Operator
 
-This is the script that is used by this library to do the backup of the database.
+These are the scripts that is used by this library to do the backup of the database.
 
 ```SQL
 IF (@BackupPath IS NOT NULL AND @BackupPath <> '')
 BEGIN
     EXEC master.dbo.xp_create_subdir @BackupPath;
 END
+```
 
+```SQL
 BACKUP DATABASE @DatabaseName
 TO DISK = @BackupLocation
 WITH
