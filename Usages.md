@@ -50,6 +50,12 @@ var token = cancellationSource.Token;
 var resultOne = backupOperator.BackupDatabaseAsync(new ConnectionOptions(connectionStringOne, backupPath), token);
 var resultTwo = backupOperator.BackupDatabaseAsync(new ConnectionOptions(connectionStringTwo, backupPath), token);
 var resultThree = backupOperator.BackupDatabaseAsync(new ConnectionOptions(connectionStringThree, backupPath), token);
+
+await Task.WhenAll(resultOne, resultTwo, resultThree).ConfigureAwait(false);
+
+var taskOne = await resultOne.ConfigureAwait(false);
+var taskTwo = await resultTwo.ConfigureAwait(false);
+var taskThree = await resultThree.ConfigureAwait(false);
 ```
 
 ### Connection Options
