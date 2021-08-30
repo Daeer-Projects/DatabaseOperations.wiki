@@ -6,7 +6,7 @@ This will be using the `BackupOperator`.
 
 ## Milestone 1
 
-Initial release.
+Initial release -> Completed.
 
 ### Features
 
@@ -20,3 +20,31 @@ Adding the restore database feature.
 
 * `BackupOperator` -> to backup a database on a local or remote server.
 * `RestoreOperator` -> to restore a database from a backup.
+
+## Milestone 3
+
+TBC
+
+### Features
+
+* `BackupOperator` -> to backup a database on a local or remote server.
+* `RestoreOperator` -> to restore a database from a backup.
+* Unknown feature(s)
+
+## Feature / Milestone ideas
+
+### Backup Operator Configurations
+
+The current backup operator does a simple, full backup.  There are several options that can be applied to the backup command.
+
+### Restore Operator Configurations
+
+The restore that is being developed for the second milestone will be a simple restore.  This restore command can have several options applied to it.  Things like restore as a new database, restore to different data and log files.
+
+### Deploy DACPAC / BACPAC
+
+SQL projects can generate DACPAC and BACPAC files.  Is it possible to use a SQL command to install those changes?
+
+### SQL Agent setup
+
+A SQL agent can run different tasks on the database.  Can I execute a SQL command to setup one of those tasks?  If so, what can we setup?
