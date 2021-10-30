@@ -48,3 +48,11 @@ SQL projects can generate DACPAC and BACPAC files.  Is it possible to use a SQL 
 ### SQL Agent setup
 
 A SQL agent can run different tasks on the database.  Can I execute a SQL command to setup one of those tasks?  If so, what can we setup?
+
+### Snapshot Operator
+
+Add the functionality to create a snapshot.  Add the functionality to restore from a snapshot.
+
+### Online and Offline Operator
+
+Add the ability to take a database offline and bring it back online.
