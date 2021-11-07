@@ -76,11 +76,11 @@ If this is left as an empty string (need to make that the default -> issue raise
 
 #### Execution Timeout (seconds)
 
-**NOTE**
+**\*\*NOTE\*\***
 
 Not to be confused with the connection timeout.
 
-**END NOTE**
+**\*\*END NOTE\*\***
 
 This is how long you want the script to be executing for.  If the database being backed up is quite large, then this needs to be a large value.
 
