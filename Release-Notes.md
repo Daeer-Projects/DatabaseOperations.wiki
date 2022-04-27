@@ -1,0 +1,27 @@
+1.0.2
+
+-> Fix vulnerability issues identified by Snyk.
+| Package                       | Introduced from                      | Fixed in                          | Project                  |
+|-------------------------|----------------------------------|---------------------------|---------------------|
+| Newtonsoft.Json 9.0.1 | Microsoft.NET.Test.Sdk 17.1.0 | Newtonsoft.Json 13.0.1 | .Tests.csproj           |
+| System.Net.Http          | NSubstitute 4.3.0                    | System.Net.Http 4.3.2    | .Tests.csproj           |
+| System.Text.RegularExpressions | NSubstitute 4.3.0    | System.Text.RegularExpressions 4.3.1 | .Tests.csproj |
+| Newtonsoft.Json 11.0.1 | Microsoft.SqlServer.SqlManagementObjects 161.47008.0 | Newtonsoft.Json 13.0.1 | DatabaseOperations.csproj  |
+| System.Net.Http          | Microsoft.SqlServer.SqlManagementObjects 161.47008.0 | System.Net.Http 4.3.2    | DatabaseOperations.csproj |
+| System.Text.RegularExpressions | Microsoft.SqlServer.SqlManagementObjects 161.47008.0  | System.Text.RegularExpressions 4.3.1 | DatabaseOperations.csproj |
+
+1.0.1
+
+-> Add support for dotnet 5.0
+
+-> Add support for dotnet 6.0
+
+-> Update NuGet dependencies
+
+-> Minor code inspection issues
+
+1.0.0
+
+-> Initial Release
+
+-> Added Database Backup Operator
