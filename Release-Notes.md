@@ -1,3 +1,9 @@
+1.0.3
+
+-> Add icon to package
+
+-> Add package detail to the project
+
 1.0.2
 
 -> Fix vulnerability issues identified by Snyk.
