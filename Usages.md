@@ -1,5 +1,7 @@
 # How to use the operators
 
+This page is going to be updated soon as there have been some signature changes that have not been released yet.
+
 ## Backup Operator
 
 To create a new instance of the `BackupOperator` you would use the following syntax:
