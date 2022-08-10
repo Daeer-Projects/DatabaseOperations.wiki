@@ -1,3 +1,9 @@
+1.0.4
+
+-> Add the preferred or more commonly used pattern which contains options
+
+-> Update ReadMe
+
 1.0.3
 
 -> Add icon to package
