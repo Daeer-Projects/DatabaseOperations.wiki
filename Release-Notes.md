@@ -1,6 +1,8 @@
-1.0.4
+1.1.#
 
--> Add the preferred or more commonly used pattern which contains options
+-> #71 - Use Nerdbank.GitVersioning for the build number
+
+-> #69 - Add the preferred or more commonly used pattern which contains options
 
 -> Update ReadMe
 
