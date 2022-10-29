@@ -1,4 +1,4 @@
-1.1.#
+1.1.5
 
 -> #75 - Fix vulnerability identified by Snyk.
 | Package                       | Introduced from                      | Fixed in                          | Project                  |
