@@ -3,7 +3,7 @@
 -> #75 - Fix vulnerability identified by Snyk.
 | Package                       | Introduced from                      | Fixed in                          | Project                  |
 |-------------------------|----------------------------------|---------------------------|---------------------|
-| System.Drawing.Common 5.0.0 | Microsoft.Data.SqlClient 4.1.0 | Newtonsoft.Json 13.0.1 | DatabaseOperations.csproj           |
+| System.Drawing.Common 5.0.0 | Microsoft.Data.SqlClient 4.1.0 | System.Drawing.Common 5.0.3 | DatabaseOperations.csproj           |
 
 -> #71 - Use Nerdbank.GitVersioning for the build number
 
