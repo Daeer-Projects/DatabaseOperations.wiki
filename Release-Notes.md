@@ -1,3 +1,12 @@
+1.1.7
+
+-> #77 - Add support for dot net 7.0.
+
+-> Updated NuGet packages.
+
+-> Fixed vulnerability found in Azure.Identity identified by Snyk.
+  - Introduced by: Microsoft.Data.SqlClient@5.0.1
+
 1.1.5
 
 -> #75 - Fix vulnerability identified by Snyk.
