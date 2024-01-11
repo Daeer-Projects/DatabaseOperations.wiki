@@ -1,3 +1,11 @@
+1.1.#
+
+-> #79 - Add support for dotnet 8.0
+
+-> #80 - Update NuGet packages due to vulnerability detected.
+  - Introduced by: Microsoft.Data.SqlClient@5.1.1
+  - For dotnet 6 version
+
 1.1.7
 
 -> #77 - Add support for dot net 7.0.
