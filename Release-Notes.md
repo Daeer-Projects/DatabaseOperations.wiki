@@ -1,4 +1,4 @@
-1.1.#
+1.1.11
 
 -> #79 - Add support for dotnet 8.0
 
