@@ -1,3 +1,9 @@
+1.1.13
+
+-> #83 - Remove `ConfigureAwait(false)` from unit tests.
+
+-> #84 - Direct reference packages that are vulnerable in Microsoft.Data.SqlClient@5.1.1
+
 1.1.11
 
 -> #79 - Add support for dotnet 8.0
