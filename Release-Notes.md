@@ -1,4 +1,4 @@
-1.1.15
+1.1.14
 
 -> #83 - Remove `ConfigureAwait(false)` from unit tests.
 
