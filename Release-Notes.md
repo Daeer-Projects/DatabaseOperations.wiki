@@ -1,3 +1,7 @@
+1.1.16
+
+-> #87 - Update the NuGet package due to the detected vulnerability.
+
 1.1.14
 
 -> #83 - Remove `ConfigureAwait(false)` from unit tests.
