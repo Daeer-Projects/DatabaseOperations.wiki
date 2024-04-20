@@ -1,3 +1,7 @@
+1.1.18
+
+-> #89 - Update `Azure.Identity` due to vulnerability detected.
+
 1.1.16
 
 -> #87 - Update the NuGet package due to the detected vulnerability.
