@@ -1,3 +1,7 @@
+1.1.23
+
+-> #93 - Update `System.Runtime.Caching` due to vulnerability detected.
+
 1.1.20
 
 -> #91 - Update `Azure.Identity` due to vulnerability detected.
