@@ -1,3 +1,7 @@
+1.1.25
+
+-> #95 - Add support for dotnet 9.
+
 1.1.23
 
 -> #93 - Update `System.Runtime.Caching` due to vulnerability detected.
