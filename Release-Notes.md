@@ -1,3 +1,8 @@
+1.2.##
+
+-> #96 - Change solution file to be `.slnx`.
+-> #98 - Add support for dotnet 10.
+
 1.1.25
 
 -> #95 - Add support for dotnet 9.
