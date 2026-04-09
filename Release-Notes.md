@@ -1,4 +1,4 @@
-1.2.##
+1.1.29
 
 -> #96 - Change solution file to be `.slnx`.
 
