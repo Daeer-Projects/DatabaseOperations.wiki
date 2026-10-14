@@ -1,3 +1,9 @@
+1.1.34
+
+-> #101 - Update `Microsoft.SourceLink.GitHub` due to vulnerability detected.
+  - Updated packages.
+  - Added direct reference to `System.Security.Cryptography.Pkcs` due to vulnerability detected. Imported from `Microsoft.Data.SqlClient`.
+
 1.1.29
 
 -> #96 - Change solution file to be `.slnx`.
